@@ -1,86 +1,86 @@
 {
   "ubo-unbreak": {
     "url": "https://ublockorigin.github.io/uAssets/filters/unbreak.min.txt",
-    "fetchedAt": "2026-09-28T23:15:37.106Z",
-    "lines": 2871,
-    "sha256": "75e3d2da5d91c77b5d1da5c4edbfb80f6a4ecf12ab587bb8788bc46f4f206fc3",
-    "version": "Wed, 23 Sep 2026 10:04:33 +0000"
+    "fetchedAt": "2026-12-13T20:10:34.637Z",
+    "lines": 2888,
+    "sha256": "d0d9109662d83ebf685753b11f078e1bb22a7dd0a3178966b1e6a14ba649db30",
+    "version": "Fri, 11 Dec 2026 11:08:37 +0000"
   },
   "easylist": {
     "url": "https://easylist.to/easylist/easylist.txt",
-    "fetchedAt": "2026-09-28T23:15:37.157Z",
-    "lines": 77697,
-    "sha256": "902e341afc9bab8fe017a846604e2f5c786e040fb74db48b62d376b9fba10f92",
-    "version": "202609282308"
+    "fetchedAt": "2026-12-13T20:10:34.773Z",
+    "lines": 83907,
+    "sha256": "69d93a1099feaab711ffdfc81bfcf4ddd400909671b2903839625b4057d6a659",
+    "version": "202612131951"
   },
   "ubo-filters": {
     "url": "https://ublockorigin.github.io/uAssets/filters/filters.min.txt",
-    "fetchedAt": "2026-09-28T23:15:37.183Z",
-    "lines": 25900,
-    "sha256": "cad68e304ab4fc7d6fff3a6476109c940889fa2fd37dc7b21c0329a3ff31be9b",
-    "version": "Mon, 28 Sep 2026 11:54:05 +0000"
+    "fetchedAt": "2026-12-13T20:10:34.819Z",
+    "lines": 26315,
+    "sha256": "0161fff2f0528d2bb2878990b9348c1d73b1be24e59ab6630527050d2f185dfd",
+    "version": "Sun, 13 Dec 2026 19:51:32 +0000"
   },
   "ubo-quick-fixes": {
     "url": "https://ublockorigin.github.io/uAssets/filters/quick-fixes.min.txt",
-    "fetchedAt": "2026-09-28T23:15:37.192Z",
-    "lines": 467,
-    "sha256": "207b8bb9aa8dd7202597a947a9c84a7dd40fb1e7546faa67754931c083e8bed1",
-    "version": "Mon, 28 Sep 2026 03:26:26 +0000"
+    "fetchedAt": "2026-12-13T20:10:34.832Z",
+    "lines": 453,
+    "sha256": "c750602b95e158db367bad17e95ab0dce7d7abf126cc77504faf0ecae4881cbb",
+    "version": "Sun, 13 Dec 2026 05:54:11 +0000"
   },
   "easyprivacy": {
     "url": "https://easylist.to/easylist/easyprivacy.txt",
-    "fetchedAt": "2026-09-28T23:15:37.232Z",
-    "lines": 56991,
-    "sha256": "79ff6c5212fb8b5ed3b5fc8a72a8296d4abc1c1d9a674878d0e5fa364a7e259c",
-    "version": "202609282300"
+    "fetchedAt": "2026-12-13T20:10:34.886Z",
+    "lines": 57840,
+    "sha256": "477f42ef012c665eb8038763cdd5df986eb5916571bad72f66ad2af73708153c",
+    "version": "202612131951"
   },
   "ubo-privacy": {
     "url": "https://ublockorigin.github.io/uAssets/filters/privacy.min.txt",
-    "fetchedAt": "2026-09-28T23:15:37.240Z",
-    "lines": 2183,
-    "sha256": "2979227f240ca0b33d267581a611d04192a60fe321d4903acd134171eecf0252",
-    "version": "Sun, 27 Sep 2026 06:52:43 +0000"
+    "fetchedAt": "2026-12-13T20:10:34.965Z",
+    "lines": 2231,
+    "sha256": "48eb87b18a41a27f9185ca39320b8c37a176a1912b73599ea99ef46e0786d1d5",
+    "version": "Sat, 12 Dec 2026 16:56:40 +0000"
   },
   "easylist-cookie": {
     "url": "https://secure.fanboy.co.nz/fanboy-cookiemonster.txt",
-    "fetchedAt": "2026-09-28T23:15:37.285Z",
-    "lines": 26057,
-    "sha256": "8eedbdc935e1e1541091d125f96934146df73a8f01648c81fd77f872a709e311",
-    "version": "2026-09-28 19:00 UTC"
+    "fetchedAt": "2026-12-13T20:10:35.068Z",
+    "lines": 26231,
+    "sha256": "9af2722f221be097d02b8c4f6924d9ef53358b17809a4be17739023ba15d214e",
+    "version": "2026-12-12 22:35 UTC"
   },
   "ubo-cookies": {
     "url": "https://ublockorigin.github.io/uAssets/filters/annoyances-cookies.txt",
-    "fetchedAt": "2026-09-28T23:15:37.294Z",
-    "lines": 5772,
-    "sha256": "ea103e892aee9f134092789119500ca03489e88bd182faeba0c45cea61d13020",
-    "version": "Mon, 28 Sep 2026 04:05:14 +0000"
+    "fetchedAt": "2026-12-13T20:10:35.086Z",
+    "lines": 5825,
+    "sha256": "3b2e321131a13b8b1cd41672f7ab0b47101a34c96ed413d7a5e849917f82b4b8",
+    "version": "Sun, 13 Dec 2026 19:44:42 +0000"
   },
   "ubo-badware": {
     "url": "https://ublockorigin.github.io/uAssets/filters/badware.min.txt",
-    "fetchedAt": "2026-09-28T23:15:37.300Z",
-    "lines": 4606,
-    "sha256": "f52bab65265525cb315ec712e41296813d33c619131b3ab1445bf10402ed8750",
-    "version": "Mon, 28 Sep 2026 15:55:35 +0000"
+    "fetchedAt": "2026-12-13T20:10:35.172Z",
+    "lines": 4967,
+    "sha256": "c0eb6015343a6d5e055348c9b316bf2203092ab7a2629cf097cc0f0271685ca5",
+    "version": "Thu, 10 Dec 2026 14:43:36 +0000"
   },
   "urlhaus": {
     "url": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-ag-online.txt",
-    "fetchedAt": "2026-09-28T23:15:39.150Z",
-    "lines": 9513,
-    "sha256": "1237f97501f252bfb465841ce70d686e1172526f82281b6e7e08a1ff8a8954c5",
+    "fetchedAt": "2026-12-13T20:10:36.043Z",
+    "lines": 207745,
+    "sha256": "97106c6a24e9adc586d2cba7787d286be97f3e69724b6c6e26649a65f44120af",
     "version": null
   },
   "phishing": {
     "url": "https://malware-filter.gitlab.io/malware-filter/phishing-filter-ag.txt",
-    "fetchedAt": "2026-09-28T23:15:40.136Z",
-    "lines": 68323,
-    "sha256": "98265504073815b6061af3b55960768018627036af1bf19534a07c337519e182",
+    "fetchedAt": "2026-12-13T20:10:36.202Z",
+    "lines": 40105,
+    "sha256": "22ae994c66f00da4a13acac3d8fd9c5931f3f149263446c21f3f3eea814e46fc",
     "version": null
   },
   "scam": {
     "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
-    "fetchedAt": "2026-09-28T23:15:40.338Z",
-    "lines": 960,
-    "sha256": "5f6fd40b522381d138b6f7b192fde0db98ae88168adba040769ca9f95a658ea5",
+    "fetchedAt": "2026-12-13T20:10:36.282Z",
+    "lines": 950,
+    "sha256": "b672809a54f8be3dcdf789a79c163b0cf75df9b2589eb1534f4c3518a67355fc",
     "version": null
   }
 }
